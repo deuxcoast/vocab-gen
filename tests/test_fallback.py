@@ -253,3 +253,86 @@ def test_an_exhausted_quota_is_billing_not_a_bad_key():
                body="The free quota has been exhausted. To continue accessing the model "
                     "on a paid basis, please complete your payment information")
     assert classify(exc) == "balance"
+
+
+# --- daily caps versus throughput --------------------------------------------
+
+
+def test_a_daily_cap_is_not_mistaken_for_throughput():
+    """Opposite actions: a throughput 429 clears in seconds, a daily one does not."""
+    from vocab_gen.generate import _is_daily_limit, _is_rate_limit
+
+    tpd = make(429, name="RateLimitError",
+               body="Your account org-cb5d <ak-fcfj> request reached organization "
+                    "TPD rate limit, current: 1502248, limit: 1500000")
+    assert _is_daily_limit(tpd)
+    assert not _is_rate_limit(tpd)
+
+    rpm = make(429, name="RateLimitError",
+               body="request reached organization max RPM: 3, please try again after 1 seconds")
+    assert not _is_daily_limit(rpm)
+    assert _is_rate_limit(rpm)
+
+
+def test_an_account_id_containing_the_acronym_is_not_a_daily_cap():
+    """Word boundaries, not substrings: vendor bodies carry opaque key ids."""
+    from vocab_gen.generate import _is_daily_limit
+
+    assert not _is_daily_limit(make(429, body="<ak-xtpdq7> max RPM: 3 exceeded"))
+
+
+def test_a_daily_cap_fails_fast_instead_of_burning_the_backoff(monkeypatch):
+    """Six retries over ~60s cannot clear a 24-hour window; they only stall the UI."""
+    from vocab_gen.generate import _with_retries
+
+    monkeypatch.setattr("vocab_gen.generate.time.sleep", lambda _s: None)
+    attempts = []
+
+    class Limited(Exception):
+        status_code = 429
+
+    def call():
+        attempts.append(1)
+        raise Limited("reached organization TPD rate limit, current: 1502248, limit: 1500000")
+
+    with pytest.raises(Limited):
+        _with_retries("moonshot", "kimi-k2.6", call)
+    assert len(attempts) == 1
+
+
+def test_a_daily_cap_still_falls_back(monkeypatch):
+    """Failing fast must reach the fallback, not just fail faster."""
+    calls = []
+
+    def once(spec, *a, **kw):
+        calls.append(spec)
+        if spec == gen.resolve_model(DEFAULT_MODEL):
+            raise GenerationError("rate_limit", "moonshot", "kimi-k2.6", "TPD rate limit")
+        return fake_outcome(spec)
+
+    monkeypatch.setattr(gen, "_generate_once", once)
+    monkeypatch.setattr(gen, "available", lambda _p: True)
+    out = generate("obdurate", ["zephyr"])
+    assert out.model == gen.resolve_model(FALLBACK_MODEL)
+    assert out.fell_back_from.kind == "rate_limit"
+
+
+def test_the_daily_cap_message_says_waiting_will_not_help():
+    """'Wait a moment and retry' is the wrong instruction for a per-day cap."""
+    from vocab_gen.generate import _explain
+
+    msg = _explain("moonshot", "kimi-k2.6",
+                   make(429, name="RateLimitError",
+                        body="reached organization TPD rate limit, current: 1502248, "
+                             "limit: 1500000"))
+    assert "per-day cap" in msg
+    assert "Wait a moment" not in msg
+    assert "1500000" in msg  # the numbers are the useful part
+
+
+def test_an_ordinary_throughput_message_is_unchanged():
+    from vocab_gen.generate import _explain
+
+    msg = _explain("moonshot", "kimi-k2.6", make(429, name="RateLimitError",
+                                                 body="max RPM: 3 exceeded"))
+    assert "Wait a moment and retry" in msg

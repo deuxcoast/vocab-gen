@@ -7,11 +7,12 @@ this module deliberately does not know about.
 from __future__ import annotations
 
 import os
+import re
 from dataclasses import dataclass
 import random
 import time
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
 from .prompts import BASELINE, PromptVariant, get as get_variant
 from .providers import (
@@ -138,6 +139,30 @@ class Generation(BaseModel):
     definition: list[str] = Field(
         description="One or two very short definition bullets for the target word."
     )
+
+    @field_validator("definition")
+    @classmethod
+    def _drop_empty_bullets(cls, bullets: list[str]) -> list[str]:
+        """Discard bullets carrying no words, and the leading-punctuation artifact.
+
+        Models sometimes return a bullet that is punctuation only — ", " or
+        ". " — or prefix a real one with a stray separator (": Dominance of one
+        group over others."). Measured on a define-only pass over the 40-word
+        golden set: 4 of 40 fully degenerate and 15 with a leading artifact on
+        qwen3.8-flash, 2 and 4 on qwen3.8-max. It survives because nothing
+        rejects it, and an empty definition then disables the giveaway check
+        rather than failing loudly.
+
+        Not raising: a good sentence with a bad definition is still worth
+        showing. The definition simply becomes empty, and gives_away_answer
+        reports "not assessable" instead of "clean".
+        """
+        cleaned = []
+        for bullet in bullets:
+            text = re.sub(r"^[^\w(]+", "", bullet).strip()
+            if re.search(r"[^\W\d_]{2,}", text):
+                cleaned.append(text)
+        return cleaned
     part_of_speech: str = Field(
         description="e.g. 'adjective', 'noun', 'transitive verb'."
     )
@@ -364,9 +389,31 @@ RATE_LIMIT_RETRIES = 6
 CONTENT_FILTER_RETRIES = 2
 
 
+# Daily caps, which arrive as a 429 like any other rate limit but mean something
+# different: the window is 24 hours, not seconds. The acronyms are matched on a
+# word boundary because vendor error bodies carry account and key ids that could
+# otherwise contain the letters.
+_DAILY_LIMIT = re.compile(
+    r"\b(tpd|rpd)\b|tokens per day|requests per day|daily (limit|quota|cap)"
+)
+
+
+def _is_daily_limit(exc: Exception) -> bool:
+    """A 429 for a per-day allowance rather than throughput.
+
+    Worth its own test because backoff cannot clear it: Moonshot's cap is
+    1,500,000 tokens per day, so six retries over ~60s spend a minute of the
+    user's time on something that will not change until tomorrow. Better to fail
+    at once and let the fallback model answer.
+    """
+    return bool(_DAILY_LIMIT.search(str(exc).lower()))
+
+
 def _is_rate_limit(exc: Exception) -> bool:
-    """A 429 that is about throughput, not an empty wallet."""
+    """A 429 that is about throughput — not an empty wallet, not a daily cap."""
     if getattr(exc, "status_code", None) != 429 and "RateLimit" not in type(exc).__name__:
+        return False
+    if _is_daily_limit(exc):
         return False
     body = str(exc).lower()
     return not any(
@@ -458,6 +505,12 @@ def _explain(provider: str, model: str, exc: Exception) -> str:
         return (
             f"{provider} reports no usable balance for {model!r}.\n"
             "Top up, or pick a model on its free tier."
+        )
+    if _is_daily_limit(exc):
+        return (
+            f"{provider} has hit a per-day cap on this account, not a throughput "
+            "limit — waiting will not clear it before the daily window resets.\n"
+            f"{str(exc)[:300]}"
         )
     if status == 429 or "RateLimit" in name:
         return f"Rate limited by {provider}. Wait a moment and retry."

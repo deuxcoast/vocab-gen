@@ -1,0 +1,746 @@
+# Educated-Register Vocabulary: A Candidate Pool
+
+**What this is.** Words meeting the criteria we discussed: low frequency, high prevalence among educated readers, high dispersion across genres of serious prose. Deliberately weighted toward the categories standard GRE/SAT lists underserve — technical crossovers, verbs, legal/political/economic vocabulary, borrowings, multiword expressions, and second senses.
+
+**What this is not.** Not flashcards. Treat it as a candidate pool: mark what you can already *use* (not merely recognize), discard those, and mine sentences from your own reading for the rest. Words are glossed briefly; register and collocation notes appear where they're the point.
+
+**Excluded on purpose:** test-prep fossils that fail the dispersion test (*pusillanimous, obstreperous, lugubrious, perspicacious, mellifluous, ebullient*, and their kin). If a word appears more often in vocabulary lists than in prose, it isn't in this category.
+
+---
+
+## 1. Technical and academic crossovers
+
+Terms that began in a discipline and escaped into general educated use. Almost entirely absent from test lists because they read as jargon; extremely high dispersion in contemporary nonfiction.
+
+### Philosophy and logic
+- **epistemic** — relating to knowledge or its justification. *Epistemic humility, epistemic status.*
+- **ontological** — concerning what exists or what kind of thing something is.
+- **teleological** — explained by purpose or end rather than cause.
+- **normative** — concerning what ought to be, as against descriptive.
+- **a priori / a posteriori** — prior to experience / derived from it.
+- **counterfactual** — contrary to fact; a "what if" claim.
+- **tautology** — a statement true by definition, hence uninformative.
+- **dialectic** — reasoning through opposed positions toward resolution.
+- **contingent** — dependent on something else; not necessary. *Contingent on, contingent upon.*
+- **necessary / sufficient** — in the technical conditional sense.
+- **reify** — treat an abstraction as a concrete thing. Usually pejorative.
+- **instantiate** — provide a concrete instance of.
+- **supervene** — depend on a lower level such that no change above without change below.
+- **defeasible** — capable of being overridden by further considerations.
+- **prima facie** — on first appearance; sufficient unless rebutted.
+- **sui generis** — of its own kind; not classifiable with anything else.
+- **qua** — in the capacity of. *The state qua employer.*
+- **ceteris paribus** — all else equal.
+- **solipsism** — the view that only one's own mind is certain.
+- **positivism** — restriction of knowledge to the empirically verifiable.
+- **empiricism / rationalism** — the standard opposed epistemologies.
+- **hermeneutic** — concerning interpretation, especially of texts.
+- **exegesis** — detailed interpretation of a text. *Exegetical.*
+- **apophatic** — defining by negation, by what a thing is not.
+- **aporia** — an impasse or unresolvable doubt in an argument.
+- **eudaimonia** — flourishing; the good life in Aristotelian ethics.
+- **deontological** — duty-based, as against consequence-based.
+- **consequentialism** — ethics judging acts by outcomes.
+- **incommensurable** — lacking a common measure for comparison.
+- **underdetermined** — insufficiently fixed by the available evidence.
+- **parsimony** — preference for the simpler explanation. *Ockham's razor.*
+- **elide** — omit or pass over; also, to blur a distinction. *Elide the difference between.*
+
+### Mathematics and formal reasoning, used figuratively
+- **orthogonal** — independent, unrelated. *That's orthogonal to the question.*
+- **degenerate** — a limiting or trivial case.
+- **monotonic** — moving in one direction only, never reversing.
+- **asymptotic** — approaching a limit without reaching it.
+- **nontrivial** — substantial; not obviously easy. Understatement marker.
+- **isomorphic** — structurally identical.
+- **recursive** — self-referential; defined in terms of itself.
+- **stochastic** — randomly determined.
+- **deterministic** — fully fixed by prior states.
+- **combinatorial** — concerning the number of possible arrangements.
+- **pathological** — a case constructed to break a general rule.
+- **necessary condition** — see above; often misused.
+- **first-order / second-order** — primary vs. derived effects.
+- **tractable / intractable** — solvable within reasonable effort.
+
+### Social science and economics
+- **endogenous / exogenous** — arising within a system / imposed from outside.
+- **salience** — prominence; the quality of standing out. *Salient.*
+- **valence** — the positive or negative charge of an association.
+- **hegemony** — dominance exercised through consent rather than force. *Hegemonic.*
+- **elasticity** — responsiveness of one quantity to change in another.
+- **externality** — a cost or benefit falling on a third party.
+- **moral hazard** — risk-taking encouraged by insulation from consequences.
+- **adverse selection** — sorting that degrades a pool through asymmetric information.
+- **rent-seeking** — capturing value without creating it.
+- **rentier** — one who lives on unearned income from assets.
+- **arbitrage** — profiting from a price difference across markets.
+- **fungible** — interchangeable, unit for unit.
+- **liquidity** — ease of conversion to cash without loss.
+- **collective action problem** — a failure to cooperate despite shared interest.
+- **path dependence** — outcomes constrained by historical accident.
+- **selection effect** — apparent pattern produced by how a sample was chosen.
+- **confounder** — a variable driving both purported cause and effect.
+- **base rate** — the underlying prevalence, often neglected.
+- **regression to the mean** — the drift of extremes toward average.
+- **heuristic** — a rule of thumb; a shortcut that usually works.
+- **stylized fact** — a simplified empirical regularity taken as given.
+- **immiseration** — progressive impoverishment.
+- **precarity** — insecure and unstable working or living conditions.
+- **anomie** — normlessness; social disintegration.
+- **habitus** — internalized dispositions shaped by social position (Bourdieu).
+- **reification** — see *reify*.
+- **positional good** — one whose value depends on others not having it.
+- **legibility** — the degree to which a system is readable by a state (Scott).
+
+---
+
+## 2. Legal, political, and constitutional
+
+In wide circulation among educated readers, and almost never on vocabulary lists.
+
+- **fiduciary** — holding a duty of trust over another's interests.
+- **indemnify** — compensate for loss; hold harmless.
+- **injunction** — a court order to do or stop doing something.
+- **tort** — a civil wrong other than breach of contract.
+- **liability** — legal responsibility; also the exposure itself.
+- **standing** — the right to bring a suit.
+- **remand** — send a case back to a lower court.
+- **stay** — a suspension of proceedings or of an order.
+- **dicta / obiter dictum** — a judge's remark not essential to the holding.
+- **holding** — the binding legal rule a case establishes.
+- **precedent** — *stare decisis*, the doctrine of following prior rulings.
+- **statutory / regulatory** — from legislation / from agency rulemaking.
+- **promulgate** — issue formally; put into effect.
+- **abrogate** — repeal or annul formally.
+- **derogate** — detract from; partially repeal.
+- **estoppel** — a bar preventing someone from contradicting prior conduct.
+- **laches** — loss of a claim through unreasonable delay.
+- **ultra vires** — beyond the legal power of the actor.
+- **de jure / de facto** — by law / in practice.
+- **ex ante / ex post** — before the fact / after it.
+- **mens rea / actus reus** — guilty mind / guilty act.
+- **habeas corpus** — the challenge to unlawful detention.
+- **writ** — a formal written court order.
+- **subpoena / deposition / discovery** — procedural apparatus.
+- **arraign** — formally charge in court.
+- **exculpatory / inculpatory** — tending to clear / to incriminate.
+- **malfeasance / misfeasance / nonfeasance** — wrongdoing / improper doing / failure to act.
+- **impunity** — exemption from punishment.
+- **amnesty / clemency / commutation / pardon** — the distinctions matter.
+- **jurisprudence** — the theory or body of law.
+- **comity** — mutual deference between jurisdictions.
+- **subsidiarity** — decisions taken at the most local competent level.
+- **plebiscite / referendum** — direct popular vote.
+- **franchise** — the right to vote. Older sense worth having.
+- **enfranchise / disenfranchise**
+- **gerrymander** — redraw boundaries for partisan advantage.
+- **incumbency** — the state of holding office.
+- **sinecure** — a position with pay and no real duties.
+- **prebend / emolument** — income attached to an office.
+- **irredentist** — seeking to reclaim territory on ethnic or historical grounds.
+- **revanchist** — driven by desire to reverse a past defeat.
+- **revisionist** — seeking to overturn an existing order or account.
+- **realpolitik** — policy driven by power rather than principle.
+- **casus belli** — an act justifying war.
+- **détente / rapprochement** — easing of tension / restoration of relations.
+- **suzerainty** — control of a subordinate state's external affairs.
+- **condominium** — joint sovereignty over a territory.
+- **autarky** — economic self-sufficiency.
+- **corporatism** — governance through organized interest blocs.
+- **clientelism** — politics organized around patronage exchange.
+- **sortition** — selection by lot rather than election.
+- **interregnum** — a gap between reigns or regimes.
+- **arrogate** — claim or seize without right. *Arrogate to oneself.*
+- **prorogue** — discontinue a legislative session without dissolving it.
+- **filibuster / cloture** — procedural obstruction / its termination.
+- **sovereign immunity, qualified immunity** — doctrines worth knowing precisely.
+
+---
+
+## 3. Verbs
+
+The most underweighted category on test lists, and the highest-yield for production. Collocations included where the word is useless without them.
+
+- **adduce** — offer as evidence. *Adduce evidence, adduce reasons.*
+- **obviate** — remove the need for. *Obviate the need for* is the standard (and redundant) collocation.
+- **vitiate** — spoil or impair the validity of. *Vitiate an argument, vitiate consent.*
+- **inhere** — exist essentially within. *Inhere in.*
+- **redound** — contribute to. *Redound to his credit, redound to the benefit of.*
+- **occlude** — block or obstruct.
+- **comport** — be consistent with. *Comport with.*
+- **militate** — weigh against. *Militate against.* Never *mitigate against.*
+- **mitigate** — make less severe.
+- **temporize** — stall to gain time.
+- **inveigh** — protest vehemently. *Inveigh against.*
+- **cavil** — raise petty objections.
+- **carp** — complain persistently over small things.
+- **importune** — press with persistent requests.
+- **arrogate** — see above.
+- **abjure** — renounce under oath.
+- **adjure** — urge solemnly.
+- **abnegate** — renounce or deny oneself.
+- **derogate** — disparage; detract. *Derogate from.*
+- **denigrate** — attack the reputation of.
+- **traduce** — speak maliciously of.
+- **calumniate** — slander.
+- **vilify** — defame.
+- **impugn** — call into question. *Impugn his motives, impugn the integrity of.*
+- **gainsay** — deny or contradict. Usually in the negative: *there is no gainsaying that.*
+- **belie** — misrepresent; also, show to be false. Genuinely ambiguous; use carefully.
+- **evince** — display or make evident.
+- **betoken** — be a sign of.
+- **presage / portend / augur** — foreshadow. *Augur well/ill.*
+- **adumbrate** — outline faintly; foreshadow.
+- **limn** — depict or describe. Marked as literary-journalistic.
+- **delineate** — describe precisely; mark the boundaries of.
+- **circumscribe** — restrict within limits.
+- **proscribe** — forbid. Opposite of *prescribe*; frequently confused.
+- **abrogate / arrogate / abnegate** — worth learning as a set, since they are constantly swapped.
+- **enjoin** — command; also, prohibit by injunction. Contronym; context disambiguates.
+- **remonstrate** — protest, argue in objection. *Remonstrate with.*
+- **expostulate** — reason earnestly in protest.
+- **demur** — object or hesitate. *Demur at.* Not *demure*.
+- **acquiesce** — accept passively. *Acquiesce in / to.*
+- **accede** — agree; also, take office. *Accede to.*
+- **countenance** — tolerate or approve. *Would not countenance.*
+- **brook** — tolerate. Almost always negative: *brook no dissent.*
+- **abide** — tolerate. *Cannot abide.*
+- **inure** — accustom to something unpleasant. *Inured to.*
+- **habituate** — accustom by repetition.
+- **obtain** — hold true, be in force. Intransitive: *the conditions that obtain.*
+- **pertain / appertain** — be relevant or belong to.
+- **subsist** — continue to exist at a minimal level.
+- **supervene** — see above.
+- **eventuate** — result in. *Eventuate in.*
+- **devolve** — pass down to; also, deteriorate into. *Devolve upon, devolve into.*
+- **redound / rebound** — distinguish.
+- **inveigle** — persuade by deception or flattery.
+- **cajole** — coax with persistent flattery.
+- **suborn** — induce to commit perjury or wrongdoing.
+- **collude / connive** — conspire / cooperate tacitly in wrongdoing.
+- **abet** — assist in wrongdoing.
+- **extirpate** — root out completely.
+- **eradicate / expunge / efface / expurgate** — remove, delete, erase, censor.
+- **redact** — edit; in current use, obscure before release.
+- **excise** — cut out.
+- **elide** — see above.
+- **conflate** — merge two things that should be distinguished. *Conflate X with Y.*
+- **equivocate** — use ambiguous language to avoid commitment.
+- **prevaricate** — speak evasively.
+- **dissemble** — conceal one's true motives.
+- **feign** — pretend.
+- **arrogate, appropriate, expropriate, sequester** — modes of taking.
+- **alienate** — in the legal sense, transfer property. *Inalienable.*
+- **devolve, delegate, deputize, abdicate** — modes of handing off.
+- **promulgate / propound / posit / postulate** — modes of putting forward.
+- **aver** — assert confidently.
+- **asseverate** — declare solemnly.
+- **avow / disavow** — acknowledge openly / deny.
+- **recant / abjure / retract / repudiate** — modes of taking back.
+- **repudiate** — reject formally. *Repudiate a debt, repudiate a claim.*
+- **abrade / attenuate / erode / vitiate** — modes of weakening.
+- **attenuate** — reduce in force or magnitude.
+- **truncate** — cut short.
+- **foreclose** — rule out in advance. *Foreclose the possibility.*
+- **preclude** — prevent, make impossible.
+- **obtrude** — force upon attention.
+- **arrogate** (yes, three times — it is worth owning).
+- **inculcate** — instill by persistent instruction. *Inculcate in / into.*
+- **indoctrinate** — the pejorative counterpart.
+- **imbue / suffuse / infuse / permeate** — modes of filling.
+- **leaven** — lighten or temper. *Leavened with humor.*
+- **temper** — moderate. *Tempered by.*
+- **inflect** — modify or bend. *Inflected by, politically inflected.*
+- **refract** — transmit through a distorting medium. Common in criticism.
+- **instantiate, exemplify, typify, epitomize** — modes of standing for.
+- **prefigure** — anticipate in an earlier form.
+- **recapitulate** — summarize; also, repeat a developmental sequence.
+- **subtend** — extend under or opposite.
+- **obviate, vitiate, abrogate** — the trio most often wanted and least often available.
+
+---
+
+## 4. Adjectives of character, disposition, and posture
+
+The traditional strength of GRE lists, so this section is selective — only entries that survive the dispersion test.
+
+- **intransigent** — refusing compromise, especially in negotiation.
+- **obdurate** — stubbornly unmoved, especially by appeals to feeling.
+- **implacable** — impossible to appease.
+- **adamant** — unshakeable in position.
+- **recalcitrant** — resisting authority or control.
+- **refractory** — unmanageable; also, resistant to treatment.
+- **truculent** — aggressively defiant, spoiling for confrontation.
+- **querulous** — habitually complaining, in a peevish register.
+- **captious** — inclined to find fault over trifles.
+- **dyspeptic** — irritable, sour in outlook.
+- **acerbic / caustic / mordant / trenchant** — grades of sharpness in speech.
+- **trenchant** — incisive and forceful. High-value.
+- **mordant** — bitingly sarcastic but usually witty.
+- **sanguine** — cheerfully confident by temperament.
+- **phlegmatic** — unexcitable, slow to react.
+- **saturnine** — gloomy and taciturn.
+- **mercurial** — volatile, changeable.
+- **choleric** — quick-tempered.
+- **equable** — even-tempered.
+- **stolid** — impassive, showing little emotion.
+- **taciturn / reticent / laconic** — habitually silent / reluctant to disclose / terse. Distinct.
+- **diffident** — lacking confidence, self-effacing. Not *indifferent*.
+- **supercilious** — contemptuously superior.
+- **imperious** — commanding, arrogantly so.
+- **peremptory** — allowing no discussion or refusal.
+- **officious** — intrusively eager to help or assert authority.
+- **venal** — corruptible, open to bribery. Not *venial*.
+- **mendacious** — habitually lying.
+- **duplicitous** — two-faced; deceitful.
+- **disingenuous** — pretending less knowledge or sincerity than one has.
+- **ingenuous** — innocently frank. The unmarked form, rarely used.
+- **fatuous** — complacently foolish.
+- **specious** — plausible but wrong. *Specious reasoning.*
+- **meretricious** — falsely attractive; showily vulgar.
+- **feckless** — ineffective and irresponsible.
+- **desultory** — lacking plan or steadiness. *Desultory conversation.*
+- **perfunctory** — done as a formality, without care.
+- **cursory** — hasty and superficial.
+- **inveterate** — long-established, habitual. *Inveterate gambler.*
+- **incorrigible** — beyond correction.
+- **intractable** — hard to control or solve.
+- **inexorable** — impossible to stop or divert.
+- **ineluctable** — inescapable.
+- **importunate** — persistently demanding.
+- **invidious** — likely to arouse resentment. *Invidious comparison, invidious distinction.*
+- **tendentious** — advancing a viewpoint under cover of neutrality. Very high value.
+- **partisan / doctrinaire / dogmatic / sectarian** — grades of commitment.
+- **doctrinaire** — rigidly applying theory regardless of practicality.
+- **latitudinarian** — permissive in matters of doctrine.
+- **catholic** (lowercase) — broad in taste or sympathy. *Catholic tastes.*
+- **parochial** — narrow in outlook.
+- **provincial** — unsophisticated in the manner of the periphery.
+- **insular** — closed off, inward-looking.
+- **chauvinist** — in the original sense, aggressively nationalistic.
+- **jingoistic** — belligerently patriotic.
+- **irenic** — aimed at peace or conciliation.
+- **emollient** — soothing, softening. Common in political journalism.
+- **anodyne** — inoffensive to the point of blandness. High value.
+- **innocuous / benign / bland / anodyne** — grades of harmlessness.
+- **salutary** — beneficial, often through discomfort. *A salutary reminder.*
+- **felicitous / infelicitous** — well-chosen / awkwardly put. Usually of phrasing.
+- **egregious** — conspicuously bad.
+- **flagrant / blatant / brazen** — distinct: obvious wrongdoing / obtrusive / shameless.
+- **parlous** — perilous. Slightly arch, still current in British journalism.
+- **precarious / tenuous / fragile / brittle** — modes of instability.
+- **tenuous** — thin, weakly supported. *Tenuous connection.*
+- **attenuated** — weakened, thinned.
+- **etiolated** — pale and weakened from lack of light. Literary but dispersed in criticism.
+- **vestigial** — surviving as a trace of something formerly functional.
+- **nascent / incipient / inchoate** — beginning / just starting / not yet formed.
+- **inchoate** — unformed, unrealized. Frequently misused to mean chaotic.
+- **protean** — changing form readily.
+- **plastic** — malleable, in the technical sense.
+- **fungible** — see above.
+- **granular** — fine-grained, detailed. Contemporary business-serious register.
+- **capacious** — roomy; broad in scope. *A capacious definition.*
+- **expansive / restrictive** — of readings and interpretations.
+- **canonical** — established as standard or authoritative.
+- **apocryphal** — of doubtful authenticity.
+- **putative** — commonly supposed to be. *The putative author.*
+- **ostensible** — apparent, as against actual.
+- **nominal** — in name only; also, small in amount.
+- **notional** — hypothetical, existing as a concept.
+- **de minimis** — too trivial to warrant attention.
+- **material** — in the legal/accounting sense, significant enough to matter.
+- **dispositive** — settling the question. *Dispositive evidence.*
+- **probative** — tending to prove.
+- **salutary, seminal, generative, fecund** — modes of productiveness.
+- **fecund** — richly productive.
+- **sclerotic** — rigid and unable to adapt. *A sclerotic bureaucracy.*
+- **ossified** — hardened into rigidity.
+- **moribund** — dying, near its end.
+- **atavistic** — reverting to an ancestral or primitive form.
+- **antediluvian** — hopelessly outdated. Half-joking register.
+- **quotidian** — daily; ordinary.
+- **banal / prosaic / pedestrian / hackneyed / trite** — grades of dullness.
+- **jejune** — naive or insubstantial. Contested; some readers hear "juvenile."
+- **abstruse / recondite / arcane / esoteric** — grades of obscurity.
+- **opaque / impenetrable / gnomic / oracular** — of unclear utterance.
+- **gnomic** — cryptically aphoristic.
+- **apposite** — strikingly appropriate. Not *opposite*.
+- **germane** — relevant to the matter at hand.
+- **cognate** — related in origin.
+- **sui generis, mutatis mutandis, pari passu** — see borrowings.
+- **hermetic** — sealed off; also, obscure and self-contained.
+- **byzantine** — excessively complex in structure.
+- **baroque** — extravagantly elaborate.
+- **rococo** — ornate to the point of excess.
+- **spartan / ascetic / austere** — grades of severity.
+- **louche** — disreputable in an attractive way.
+- **raffish** — unconventionally and appealingly disreputable.
+- **arriviste / parvenu** — the newly and conspicuously arrived.
+- **effete** — exhausted, having lost vitality. Contested current usage.
+- **decadent** — in decline through excess.
+- **libertine / licentious / dissolute** — grades of moral looseness.
+- **venerable / hoary / vaunted** — of aged reputation. *Vaunted* is usually ironic.
+
+---
+
+## 5. Abstract nouns
+
+- **lacuna** — a gap, especially in a text or argument. Plural *lacunae*.
+- **aporia** — see above.
+- **elision** — the act of passing over or blurring.
+- **conflation** — improper merging of distinct things.
+- **equivocation** — trading on ambiguity.
+- **casuistry** — over-subtle reasoning, especially to rationalize.
+- **sophistry** — clever but fallacious argument.
+- **solecism** — a grammatical error; a breach of etiquette.
+- **catachresis** — a strained or mixed metaphor.
+- **litotes** — understatement by negation. *Not unattractive.*
+- **meiosis / hyperbole** — understatement / overstatement.
+- **synecdoche / metonymy** — part for whole / associated thing for thing.
+- **chiasmus** — inverted parallel structure.
+- **anaphora** — repetition at the start of successive clauses.
+- **zeugma** — one word governing two in different senses.
+- **apophasis** — raising a subject by declining to mention it.
+- **paralipsis** — a near-synonym for the above.
+- **bathos** — an unintended drop from the elevated to the trivial.
+- **pathos / ethos / logos** — the rhetorical appeals.
+- **peroration** — the concluding, climactic part of a speech.
+- **exordium** — the opening of a speech.
+- **encomium / panegyric / eulogy** — formal praise.
+- **jeremiad** — a prolonged lamentation or complaint.
+- **philippic** — a bitter verbal attack.
+- **polemic** — a strongly argued attack on a position.
+- **apologia** — a formal defense of one's position. Not an apology.
+- **animadversion** — critical or censorious comment.
+- **imprimatur** — official approval. *Bear the imprimatur of.*
+- **provenance** — origin and chain of custody.
+- **pedigree** — lineage; also, credentials.
+- **valence, salience, granularity** — see above.
+- **verisimilitude** — the appearance of truth.
+- **facticity** — the quality of being brute fact.
+- **contingency** — dependence on circumstance; the fact of not being necessary.
+- **teleology** — purpose-driven explanation.
+- **eschatology** — doctrine of final things. *Eschatological* is used loosely.
+- **soteriology, theodicy** — salvation doctrine / the problem of evil.
+- **theodicy** — justification of a good God given evil. Used metaphorically in politics.
+- **hagiography** — uncritically admiring biography. Very high value, very common.
+- **historiography** — the study of how history is written.
+- **genealogy** — in the Nietzschean/Foucauldian sense, the history of a concept.
+- **etiology** — the study of causes, especially of disease.
+- **taxonomy / typology / nomenclature** — systems of classification and naming.
+- **ontology** — in both the philosophical and information-science senses.
+- **epistemology**
+- **praxis** — practice as against theory; theory enacted.
+- **poiesis / mimesis** — making / imitation.
+- **catharsis** — purgation of emotion.
+- **anagnorisis / peripeteia** — recognition / reversal, in dramatic structure.
+- **denouement** — the unwinding after the climax.
+- **caesura** — a break or pause. Used figuratively for historical ruptures.
+- **interregnum** — see above.
+- **zeitgeist / weltanschauung** — spirit of the age / worldview.
+- **milieu** — social environment.
+- **demimonde** — a disreputable social fringe.
+- **cognoscenti / literati / illuminati** — those in the know.
+- **claque** — a group of organized admirers or supporters.
+- **coterie / cabal / clique / camarilla** — small closed groups, ascending in sinister.
+- **junta / cadre / apparat / nomenklatura** — organized power structures.
+- **apparatchik** — a functionary of a bureaucratic machine.
+- **factotum** — a general employee doing all kinds of work.
+- **amanuensis** — a literary assistant, especially one taking dictation.
+- **éminence grise** — a powerful adviser operating behind the scenes.
+- **eminence / preeminence / prepotency**
+- **hubris / nemesis / hamartia** — the tragic sequence.
+- **schadenfreude / ressentiment** — pleasure at others' misfortune / envious moralized resentment.
+- **ressentiment** — worth distinguishing from plain resentment. Nietzschean.
+- **anomie, precarity, immiseration** — see above.
+- **penury / indigence / privation / destitution** — grades of poverty.
+- **largesse** — generous giving, with a hint of condescension.
+- **munificence / beneficence** — generosity / doing good.
+- **probity** — moral uprightness.
+- **rectitude** — correctness of conduct.
+- **turpitude** — depravity. *Moral turpitude* is the legal term of art.
+- **perfidy** — treachery. *Perfidious.*
+- **chicanery** — trickery, especially in argument or legal maneuvering.
+- **legerdemain** — sleight of hand, literal or figurative.
+- **subterfuge** — a deceptive stratagem.
+- **artifice** — cunning; also, skilled construction. Both senses live.
+- **contrivance** — a scheme or a device; something evidently arranged.
+- **expedient** — a convenient means, with a hint of the unprincipled.
+- **exigency** — an urgent demand of circumstance.
+- **vicissitude** — a change of fortune. Usually plural.
+- **peripety** — a sudden reversal.
+- **contingency, eventuality, contingency plan**
+- **surfeit** — an excess. *A surfeit of.*
+- **dearth / paucity** — a scarcity.
+- **plethora** — an overabundance. Strictly, excess rather than mere plenty.
+- **panoply** — a complete array.
+- **welter** — a confused mass. *A welter of.*
+- **congeries** — a disorderly collection.
+- **farrago** — a confused mixture. *A farrago of nonsense.*
+- **melange / pastiche / bricolage** — mixtures, ascending in deliberateness.
+- **pastiche** — a work imitating another's style, without satire.
+- **parody / burlesque / travesty / lampoon** — modes of mockery.
+- **frisson** — a sudden thrill of excitement or fear.
+- **longueur** — a tedious passage in a work.
+- **lassitude** — weariness, lack of energy.
+- **torpor** — sluggish inactivity.
+- **inanition** — exhaustion from lack of nourishment.
+- **ennui** — weary dissatisfaction; existential boredom.
+- **acedia** — spiritual sloth or listlessness.
+- **equanimity** — composure under strain.
+- **sangfroid** — coolness under pressure.
+- **aplomb** — self-assurance in demanding circumstances.
+- **hauteur** — haughtiness of manner.
+- **effrontery** — insolent boldness.
+- **temerity** — reckless boldness. *Had the temerity to.*
+- **alacrity** — cheerful readiness. *With alacrity.*
+- **celerity** — speed.
+- **asperity** — harshness of tone.
+- **acrimony** — bitterness in dispute.
+- **rancor** — long-held bitter resentment.
+- **umbrage** — offense. *Take umbrage at.*
+- **opprobrium** — public disgrace or harsh censure.
+- **obloquy** — verbal abuse; the resulting disgrace.
+- **calumny** — slander.
+- **approbation / opprobrium** — approval / condemnation. Useful pair.
+- **compunction** — a scruple; a pang of conscience. Usually negative: *without compunction.*
+- **scruple** — a moral hesitation.
+- **qualm** — a misgiving.
+- **caveat** — a warning or qualification.
+- **proviso** — a stipulated condition.
+- **stricture** — a restriction; also, a severe criticism.
+- **strictures, sanctions, embargoes, moratoria**
+- **moratorium** — an authorized suspension.
+- **desideratum** — something needed or wanted. Plural *desiderata*.
+- **imprimatur, sine qua non, quid pro quo**
+- **sine qua non** — an indispensable condition.
+
+---
+
+## 6. Borrowings and set foreign phrases
+
+Register markers more than vocabulary. Learn what each signals, not just what it means.
+
+- **sui generis, prima facie, ex ante, ex post, de facto, de jure, ad hoc, ad hominem**
+- **a fortiori** — all the more so.
+- **mutatis mutandis** — with the necessary changes made.
+- **pari passu** — on equal footing.
+- **inter alia** — among other things.
+- **passim** — throughout, in citations.
+- **sic passim, ibid., op. cit.**
+- **pace** (pah-chay) — with due respect to, in disagreeing. *Pace Chomsky.*
+- **contra** — against, in citation.
+- **vide, cf., q.v.**
+- **ceteris paribus, ipso facto, per se, qua**
+- **reductio ad absurdum**
+- **non sequitur**
+- **petitio principii** — begging the question, properly used.
+- **tabula rasa** — blank slate.
+- **deus ex machina** — an implausible rescuing device.
+- **in medias res** — beginning in the middle.
+- **bildungsroman** — a novel of formation.
+- **künstlerroman, roman à clef**
+- **jouissance, différance** — high theory; know them to read criticism.
+- **gestalt, umwelt, dasein, angst, weltschmerz**
+- **schadenfreude, ressentiment, zeitgeist, realpolitik, ostpolitik**
+- **gemeinschaft / gesellschaft** — community / society, in Tönnies's sense.
+- **volk, kitsch, ersatz, doppelgänger, leitmotif, wanderlust, schmaltz**
+- **ersatz** — an inferior substitute.
+- **bien-pensant** — right-thinking, conventionally virtuous. Pejorative.
+- **arriviste, parvenu, nouveau riche**
+- **flâneur** — an idle urban stroller-observer.
+- **raison d'être, coup de grâce, fait accompli, tour de force, cause célèbre**
+- **volte-face** — a complete reversal of position.
+- **contretemps** — an awkward mishap or minor dispute.
+- **rapprochement, détente, entente**
+- **lèse-majesté** — an affront to dignity or authority.
+- **noblesse oblige**
+- **mot juste** — the exactly right word.
+- **esprit de corps, esprit de l'escalier**
+- **amour propre** — self-regard, vanity.
+- **hauteur, sangfroid, insouciance, nonchalance**
+- **insouciance** — casual unconcern.
+- **soi-disant** — self-styled, so-called.
+- **de rigueur** — required by custom.
+- **outré** — unconventional to the point of shocking.
+- **recherché** — obscure, rarefied, chosen with studied care.
+- **milieu, demimonde, coterie, salon**
+- **apparat, nomenklatura, samizdat, agitprop**
+- **caudillo, junta, putsch, coup**
+- **lacuna, corpus, oeuvre, opus**
+- **oeuvre** — a creator's complete body of work.
+- **magnum opus, chef-d'oeuvre**
+- **in situ, in vivo, in vitro, ex nihilo, ab initio, ad infinitum**
+- **status quo ante, terra incognita, terra nullius**
+- **modus vivendi** — a workable arrangement between disputants.
+- **modus operandi**
+- **quid pro quo, sine qua non, non-negotiable**
+- **primus inter pares** — first among equals.
+
+---
+
+## 7. Multiword expressions
+
+Brysbaert's estimate had a typical adult holding around 4,200 non-transparent multiword expressions. Test lists contain essentially none. These carry as much register signal as single words, and they are the most efficient thing on this document to learn.
+
+- **damn with faint praise** — praise so weak it condemns.
+- **beggar belief / beggar description** — exceed what can be believed or described.
+- **give the lie to** — expose as false.
+- **of a piece with** — consistent with; of the same character as.
+- **cut against** — tell in the opposite direction. *Cuts against the grain of.*
+- **tell against** — count as evidence contrary to.
+- **make common cause with** — ally with over a shared aim.
+- **hoist by his own petard** — undone by his own scheme.
+- **the exception that proves the rule** — properly: *proves* = tests.
+- **more honored in the breach** — properly, a custom better broken than kept.
+- **beg the question** — assume what is to be proved. The other sense has won; know both.
+- **special pleading** — applying a standard selectively.
+- **motte and bailey** — retreating from a strong claim to a defensible one.
+- **isolated demand for rigor**
+- **steelman / strawman**
+- **proves too much** — an argument that would also establish absurdities.
+- **on all fours with** — precisely analogous. Legal register.
+- **without prejudice / with prejudice** — dismissals that do and don't bar refiling.
+- **for the avoidance of doubt**
+- **all things considered / on balance / other things equal**
+- **in the breach / in the main / in the round / in the abstract**
+- **to a first approximation**
+- **mutatis mutandis** — see above; functions as a multiword hedge.
+- **a distinction without a difference**
+- **the tail wagging the dog**
+- **the thin end of the wedge**
+- **a bridge too far**
+- **the dog that didn't bark** — significant absence of evidence.
+- **the soft bigotry of low expectations**
+- **the banality of evil**
+- **the narcissism of small differences**
+- **crossing the Rubicon / the die is cast**
+- **Pyrrhic victory**
+- **Gordian knot / cut the Gordian knot**
+- **Procrustean bed**
+- **Sisyphean / Herculean / Augean**
+- **Potemkin village** — a facade concealing emptiness.
+- **cargo cult** — imitating the form of a thing without its substance.
+- **Chesterton's fence** — don't remove what you don't understand the purpose of.
+- **Goodhart's law** — a measure that becomes a target ceases to be a good measure.
+- **Occam's razor / Hanlon's razor**
+- **Overton window**
+- **the streetlight effect**
+- **rounding error / noise floor / signal to noise**
+- **shot through with** — pervaded by. *Shot through with contradictions.*
+- **freighted with** — carrying heavy implication.
+- **redolent of** — strongly suggestive of.
+- **inflected by / refracted through**
+- **at a remove from**
+- **at pains to** — taking care to. *At pains to emphasize.*
+- **hard put to / hard pressed to**
+- **not least because**
+- **if anything** — as a corrective intensifier.
+- **not so much X as Y**
+- **all the more so for**
+- **to say nothing of / let alone**
+- **such as it is / for what it's worth**
+- **in short order / in the event / in the main**
+- **by the same token / by turns / by degrees**
+- **by any measure / on any account**
+- **stands or falls on**
+- **turns on** — depends critically on. *The case turns on intent.*
+- **speaks to** — bears on, is evidence about. *Speaks to his character.*
+- **goes to** — legal register: *goes to the weight of the evidence.*
+- **admits of** — allows the possibility of. *Admits of no exception.*
+- **wants for** — lacks. *Wants for nothing.*
+- **owes more to X than to Y**
+- **traffics in** — deals in, pejorative. *Traffics in innuendo.*
+- **trades on** — exploits. *Trades on his reputation.*
+- **labors under** — is burdened by. *Labors under the misapprehension that.*
+- **is not without** — litotes marker. *Not without merit.*
+- **do violence to** — distort badly. *Does violence to the text.*
+- **put paid to** — end decisively. British.
+- **make heavy weather of** — struggle unnecessarily with.
+- **give short shrift to**
+- **honor in the observance**
+- **cast in relief / throw into relief**
+- **run to ground / run its course / run to type**
+
+---
+
+## 8. Second senses of common words
+
+Not new vocabulary. But this is where a great deal of educated prose does its work, and it's invisible to every word list.
+
+- **obtain** — hold true. *The conditions that obtain in wartime.*
+- **admit** — allow of. *Admits of two readings.*
+- **want** — lack. *Wanting in judgment.*
+- **suffer** — allow. *Suffer him to speak.*
+- **tender** — offer formally. *Tender a resignation.*
+- **table** — in BrE, bring forward; in AmE, postpone. Genuinely opposite.
+- **sanction** — permit, or penalize. Contronym.
+- **cleave** — split, or adhere to. Contronym.
+- **let** — permit, or hinder (*without let or hindrance*).
+- **peruse** — read carefully, not skim. The careful sense is losing.
+- **nonplussed** — bewildered. The American "unfazed" sense is now common; be aware.
+- **fulsome** — excessive to the point of insincerity, not abundant.
+- **enormity** — great wickedness, not great size. Contested.
+- **decimate** — strictly, reduce by a tenth. Lost, but people notice.
+- **presently** — soon, or currently. Both live.
+- **moot** — debatable, or rendered irrelevant. AmE favors the second.
+- **egregious** — originally, conspicuously *good*. Dead sense, useful for reading old texts.
+- **artificial** — made with art. Older sense.
+- **prevent** — go before. In older texts.
+- **manufacture, condescend, officious, obnoxious, nice, silly, quaint** — all with older senses worth knowing for pre-1900 reading.
+- **discriminate** — distinguish finely. *A discriminating reader.*
+- **invest** — endow with. *Invested with authority.*
+- **charge** — entrust. *Charged with the task of.*
+- **entertain** — consider. *Entertain a motion, entertain the possibility.*
+- **appreciate** — grasp fully; also, increase in value.
+- **allow** — concede. *I allow that.*
+- **submit** — propose for consideration. *I submit that.*
+- **hold** — rule or maintain. *The court held.*
+- **find** — determine as fact. *The jury found.*
+- **argue** — provide evidence for. *This argues a deeper problem.*
+- **read** — interpret as. *I read him as saying.*
+- **figure** — represent. *Figured as a hero.*
+- **tell** — count, have effect. *Tells against him.*
+- **answer** — correspond to. *Answers to that description.*
+- **compass** — achieve or encircle. *Compass his downfall.*
+- **purchase** — leverage or grip. *Gain purchase on the problem.*
+- **traffic** — see above.
+- **occasion** (verb) — cause. *Occasioned by.*
+- **style** (verb) — designate. *Styles himself a reformer.*
+- **number** (verb) — amount to; also, include. *Numbered among.*
+- **rehearse** — recount in detail. *Rehearse the arguments.*
+- **canvass** — examine thoroughly; also, solicit.
+- **broach** — raise a subject.
+- **countenance** (noun/verb) — face / tolerate.
+- **temper** (noun/verb) — disposition / moderate.
+- **sound** (verb) — probe the depth of. *Sound him out.*
+- **husband** (verb) — conserve. *Husband his resources.*
+- **weather** (verb) — endure.
+- **brook** (verb) — see above.
+- **school** (verb) — train or discipline. *Schooled his features.*
+- **flag** (verb) — decline in vigor; also, mark for attention.
+- **found / founder / flounder** — establish / sink / struggle.
+- **militate / mitigate** — see above.
+- **flout / flaunt** — defy openly / display ostentatiously.
+- **comprise / compose** — the whole comprises the parts.
+- **fortuitous** — by chance, not necessarily lucky.
+- **noisome** — foul-smelling, not noisy.
+- **restive** — restless under restraint, not restful.
+- **enervate** — weaken, not energize.
+- **disinterested** — impartial, not uninterested. Worth defending.
+- **refute / rebut** — disprove / argue against.
+- **infer / imply** — the listener infers, the speaker implies.
+- **proscribe / prescribe**
+- **adverse / averse**
+- **discreet / discrete**
+- **principal / principle**
+- **complement / compliment**
+
+---
+
+## How to use this
+
+1. **Triage first.** Go through and mark three states: *can use in writing*, *recognize but couldn't define*, *don't know*. Only the last two are work, and I'd expect the middle category to be much larger than you assume.
+2. **Don't build cards from these glosses.** They're pointers. Find the word in real prose, take that sentence, cloze the target, and put collocation plus register on the back — the design we discussed.
+3. **Prioritize sections 3 and 7.** Verbs and multiword expressions convert to active use most readily and are the least covered by anything else you could study.
+4. **Kill anything that doesn't earn its place.** If a word is just a Latinate synonym for a plain one you already have, drop it. The test is whether it carves a distinction, not whether it sounds elevated.
